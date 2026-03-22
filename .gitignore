@@ -1,0 +1,6 @@
+# Kaggle Wiki Traffic train files exceed GitHub's 100 MB limit
+data/train_1.csv
+data/train_1.csv.zip
+
+# Local Python environment
+.venv/
